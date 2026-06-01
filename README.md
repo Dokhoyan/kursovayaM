@@ -56,7 +56,3 @@ docker compose up --build
 - ReDoc: `http://localhost:8000/redoc`
 - OpenAPI JSON: `http://localhost:8000/openapi.json`
 - Project docs: `./docs/README.md`
-
-## Примечание
-
-Используется похожая на Avito service-структура (`lib/...`), но без внутренних Avito-фреймворков и клиентов.
